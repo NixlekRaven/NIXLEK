@@ -141,8 +141,6 @@ Small experiments in motion design, responsive layouts, interaction patterns, an
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NixlekRaven&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d9a5&icon_color=39d9a5&text_color=c9d1d9&rank_icon=github" alt="NixlekRaven GitHub stats">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NixlekRaven&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d9a5&text_color=c9d1d9" alt="Most used languages">
 
 <img width="90%" src="https://streak-stats.demolab.com?user=NixlekRaven&hide_border=true&background=0D1117&ring=39D9A5&fire=39D9A5&currStreakLabel=39D9A5&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="NixlekRaven GitHub streak">
 
