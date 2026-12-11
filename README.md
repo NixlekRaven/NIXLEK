@@ -17,25 +17,7 @@
 
 ## `01 / ABOUT`
 
-```js
-const developer = {
-  alias: "NIXLEK",
-  focus: [
-    "Web Development",
-    "App Development",
-    "Interactive UI/UX",
-    "Desktop Tools & Systems"
-  ],
-  exploring: [
-    "Modern JavaScript & TypeScript",
-    "Python & C++",
-    "Kotlin, Java & Flutter",
-    "Cloudflare & REST APIs"
-  ],
-  mindset: "Build with purpose. Refine every detail.",
-  status: "Always learning, always building."
-};
-```
+
 
 I enjoy turning ideas into polished, useful digital experiences. My interests span responsive websites, mobile applications, desktop utilities, interface engineering, and practical systems tooling. I value clean structure, thoughtful interactions, performance, and usability.
 
