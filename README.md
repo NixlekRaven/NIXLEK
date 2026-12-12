@@ -85,6 +85,32 @@ A responsive hardware storefront focused on product discovery, catalogue organiz
 <tr>
 <td width="50%" valign="top">
 
+### ◈ NIXHUB
+**Open-cinema streaming experience · Initial build**
+
+A responsive film discovery and playback website powered by the Internet Archive's open media catalog, with licence-aware playback and direct downloads when permitted.
+
+`HTML` `CSS` `JavaScript` `Internet Archive API` `Cloudflare Pages`
+
+[**Explore NixHub source ↗**](https://github.com/NixlekRaven/MovieBox-Nixlek-Official/tree/main/web)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ MOVIEBOX-NIXLEK
+**Windows media discovery & downloader · Maintained**
+
+A Windows terminal application for discovering media, selecting supported streams and managing downloads with pause/resume support.
+
+`Rust` `Cargo` `PowerShell` `GitHub Actions`
+
+[**View repository ↗**](https://github.com/NixlekRaven/MovieBox-Nixlek-Official)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### ◈ EMULATOR COMPATIBILITY LAB
 **Compatibility & performance research · Concept**
 
