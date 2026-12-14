@@ -114,6 +114,8 @@ A dedicated Windows media project built around a branded application experience,
 
 <sub>STATUS · RELEASED / EVOLVING</sub>
 
+[<strong>VIEW SOURCE CODE ↗</strong>](https://github.com/NixlekRaven/MovieBox-Nixlek-Official)
+
 </td>
 </tr>
 <tr>
