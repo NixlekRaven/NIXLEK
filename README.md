@@ -1,178 +1,246 @@
 <div align="center">
 
-<img src="./assets/binary-rain.gif" alt="NIXLEK animated binary rain banner" width="100%">
+<img src="./assets/binary-rain.gif" width="100%" alt="NIXLEK animated digital banner">
 
-# NIXLEK
-### Developer · Digital Product Builder · UI & Application Development
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=INDEPENDENT+DEVELOPER;DIGITAL+PRODUCT+BUILDER;WEB+%26+APPLICATION+DEVELOPMENT;IDEAS+INTO+INTERACTIVE+REALITY" alt="Animated NIXLEK introduction">
 
-**Turning ideas into useful digital experiences — from responsive websites to desktop applications.**
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-NixlekRaven-181717?style=for-the-badge&logo=github)](https://github.com/NixlekRaven)
-[![Portfolio](https://img.shields.io/badge/Portfolio-NIXLEK-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/NixlekRaven/NIXLEK)
-[![Profile Views](https://komarev.com/ghpvc/?username=NixlekRaven&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/NixlekRaven)
+# N I X L E K
+
+**BUILD • EXPLORE • INNOVATE**
+
+[![GitHub](https://img.shields.io/badge/GitHub-NixlekRaven-111827?style=for-the-badge&logo=github)](https://github.com/NixlekRaven)
+[![Profile Views](https://komarev.com/ghpvc/?username=NixlekRaven&style=for-the-badge&color=8b5cf6&label=VISITORS)](https://github.com/NixlekRaven)
 
 </div>
 
 ---
 
-## 01 — About
+<div align="center">
 
-I'm NIXLEK, an independent developer and digital product builder interested in creating polished, practical software. My work spans web experiences, desktop applications, product interfaces, API integrations, and cloud-based deployments.
+### 「 ABOUT THE DEVELOPER 」
 
-I enjoy taking a project from an idea to a usable release: planning the experience, building the interface, connecting services, refining details, and improving it through iteration.
+*I turn ambitious ideas into digital experiences.*
 
-**What I care about:** clean UI, smooth interactions, performance, practical functionality, and thoughtful product identity.
+</div>
 
-## 02 — Languages & Technologies
+I'm **NIXLEK** — an independent developer focused on building distinctive digital products across web, desktop, application interfaces, and gaming-related tools. I enjoy the complete process: shaping an idea, designing its identity, engineering its features, and refining the experience until it feels right.
 
-### Hands-on project technologies
+My projects range from media platforms and commercial concepts to private utility panels and experimental software. I value creativity, functionality, visual identity, and continuous improvement.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+---
 
-### Tools, platforms & integrations
+<div align="center">
 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
-![TMDB](https://img.shields.io/badge/TMDB-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
-![AniList](https://img.shields.io/badge/AniList-02A9FF?style=flat-square)
+## 「 LANGUAGE MATRIX 」
 
-### Exploring & expanding
+*Languages & technologies represented in my portfolio*
 
-Python · C++ · TypeScript · Kotlin · Java · Dart / Flutter · C# / .NET · SQL
+</div>
 
-*Technology labels describe tools used in projects or currently being explored; they are not a claim of equal proficiency in every technology.*
+<div align="center">
 
-## 03 — Featured Projects
+**WEB & FRONTEND**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**APPLICATION & MOBILE**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**SYSTEMS, SCRIPTING & DATA**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**PLATFORMS & WORKFLOW**
+
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+## 「 PROJECT ARCHIVE 」
+
+*Seven builds. Different challenges. One creator.*
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ NIXHUB
-**Movie, TV & anime discovery platform**
+### 01 / NIXHUB
+**Cinematic Discovery & Playback**
 
-A cinematic web experience for discovering titles, exploring details, browsing anime, and watching supported content through an in-site player.
+A modern movie, television, and anime discovery experience with a custom interface and integrated playback experience.
 
-- Responsive discovery and search experience
-- Movie and TV detail pages
-- Anime catalogue and metadata
-- In-site playback interface
-- Cloudflare Worker backend
+- Movie and TV discovery
+- Search, metadata and title details
+- Anime catalogue experience
+- In-site player interface
+- Cloudflare-powered backend
 
-**Status:** Live project
+<sub>STATUS · LIVE</sub>
 
-[Open NIXHUB ↗](https://nixhub.niloyytnew.workers.dev) · [Source code ↗](https://github.com/NixlekRaven/NIXHUB)
-
-HTML · CSS · JavaScript · Cloudflare Workers · REST APIs
+[<strong>ENTER NIXHUB ↗</strong>](https://nixhub.niloyytnew.workers.dev)
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ MOVIEBOX-NIXLEK
-**Windows desktop application**
+### 02 / MOVIEBOX-NIXLEK
+**Windows Media Application**
 
-A Windows media application developed as an evolving desktop software project, with a focus on a polished branded experience and practical media workflows.
+A dedicated Windows media project built around a branded application experience, media discovery workflows, and ongoing product development.
 
-- Dedicated Windows application
-- Versioned releases and updates
-- Installer and release automation
-- Ongoing feature development
+- Windows desktop application
+- Media discovery and application workflows
+- Versioned releases
+- Build and release automation
 
-**Status:** Published releases
-
-[View project & releases ↗](https://github.com/NixlekRaven/MovieBox-Nixlek-Official)
-
-Rust · PowerShell · Cargo · GitHub Actions
+<sub>STATUS · RELEASED / EVOLVING</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ ZEVRIK
-**PC hardware retail & technology brand**
+### 03 / ZEVRIK
+**PC Hardware & Technology Brand**
 
-A developing PC hardware retail concept focused on product discovery, hardware categories, customer support, and a premium gaming-oriented identity.
+A premium gaming-hardware retail concept being developed around product discovery, organized catalogues, customer support, and a recognizable brand identity.
 
-- Hardware catalogue planning
-- Product and brand organization
+- PC components and hardware categories
+- Product catalogue experience
 - Customer inquiry workflows
-- Storefront and brand development
+- Storefront and brand ecosystem
 
-**Status:** In development
-
-Web UI · E-commerce Planning · Cloudflare
+<sub>STATUS · IN DEVELOPMENT</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ INTERFACE LAB
-**UI experiments & web concepts**
+### 04 / AURATOPUP
+**Digital Top-Up Platform**
 
-A collection of frontend experiments exploring modern layouts, motion, responsive behavior, and distinctive visual identities.
+A digital top-up platform concept focused on a streamlined customer journey, organized services, and a clean purchasing experience.
 
-- Interactive interface concepts
-- Responsive layouts
-- Animation and micro-interactions
-- Visual design exploration
+- Service and product categories
+- Structured order flow concept
+- Customer-focused interface
+- Cloud-oriented backend planning
 
-**Status:** Ongoing experiments
+<sub>STATUS · IN DEVELOPMENT</sub>
 
-HTML · CSS · JavaScript
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05 / PRIVATE — FREE FIRE EMULATOR BYPASS
+**Private Emulator Research Project**
+
+A private project exploring emulator-side compatibility and controlled testing workflows for Free Fire environments.
+
+<sub>STATUS · PRIVATE PROJECT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 06 / PRIVATE — FREE FIRE PANEL
+**Private Game Utility Panel**
+
+A private panel project associated with Free Fire, developed separately from public-facing portfolio products.
+
+<sub>STATUS · PRIVATE PROJECT</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 07 / PUBG MOBILE — EMULATOR PANEL
+**VNHAX · Private Panel Project**
+
+A separate private panel project associated with PUBG Mobile emulator environments.
+
+<div align="center">
+
+[![VNHAX](https://img.shields.io/badge/VNHAX.SITE-OPEN_WEBSITE-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vnhax.site)
+
+<sub>STATUS · PRIVATE PROJECT</sub>
+
+</div>
 
 </td>
 </tr>
 </table>
 
-## 04 — What I'm Building Toward
-
-- **Web development:** responsive websites, product interfaces, and interactive experiences.
-- **Application development:** desktop software and practical utilities.
-- **API & backend integration:** connecting services and building reliable application workflows.
-- **Cloud deployment:** deploying and maintaining projects with modern developer platforms.
-- **Product design:** turning a concept into a coherent, recognizable digital product.
-
-## 05 — Development Approach
-
-| Focus | Priority |
-|---|---|
-| User experience | Clear, intuitive, responsive interfaces |
-| Performance | Lightweight pages and efficient workflows |
-| Functionality | Features that solve real user needs |
-| Reliability | Testing, iteration, and maintainable structure |
-| Product identity | Consistent branding and thoughtful details |
-
-## 06 — GitHub
-
-Explore my repositories, follow development, and see what I'm building.
+---
 
 <div align="center">
 
-[![GitHub Profile](https://img.shields.io/badge/EXPLORE_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NixlekRaven)
-[![Repositories](https://img.shields.io/badge/VIEW_PROJECTS-7c3aed?style=for-the-badge&logo=git&logoColor=white)](https://github.com/NixlekRaven?tab=repositories)
+## 「 CREATIVE WORKFLOW 」
 
 </div>
 
-## 07 — Contact & Collaboration
-
-Have an idea, a project, or an opportunity to collaborate?
-
-The best place to reach me is through [GitHub](https://github.com/NixlekRaven).
+| AREA | WHAT I FOCUS ON |
+|:---|:---|
+| **Interface design** | Distinctive layouts, visual systems, responsive experiences |
+| **Development** | Turning concepts into usable web and application projects |
+| **Product thinking** | Clear features, practical workflows, recognizable identity |
+| **Experimentation** | Exploring new tools, ideas, and technical approaches |
+| **Iteration** | Refining details, fixing issues, and improving releases |
 
 ---
 
 <div align="center">
 
-01001110 01001001 01011000 01001100 01000101 01001011
+## 「 CURRENTLY EXPLORING 」
 
-### NIXLEK
-**Built with curiosity. Driven by execution.**
+WEB EXPERIENCES　 ·　 DESKTOP SOFTWARE　 ·　 MOBILE DEVELOPMENT
+
+CLOUD PLATFORMS　 ·　 API INTEGRATION　 ·　 UI MOTION
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=NixlekRaven&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" height="165" alt="NIXLEK GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NixlekRaven&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" height="165" alt="Most used repository languages">
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=NixlekRaven&hide_border=true&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" width="90%" alt="GitHub contribution streak">
+
+</div>
+
+---
+
+<div align="center">
+
+## 「 CONNECT WITH NIXLEK 」
+
+**Have an idea worth building? Let's make it real.**
+
+[![GitHub](https://img.shields.io/badge/FOLLOW_NIXLEK-181717?style=for-the-badge&logo=github)](https://github.com/NixlekRaven)
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=17&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&lines=THANKS+FOR+VISITING;STAY+CURIOUS.+KEEP+BUILDING.;SEE+YOU+IN+THE+NEXT+PROJECT." alt="Animated sign-off">
+
+**NIXLEK** · *Built beyond the ordinary.*
 
 </div>
