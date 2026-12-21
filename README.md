@@ -93,7 +93,7 @@ I enjoy exploring different areas of development, learning new technologies, and
 <tr>
 <td width="50%" valign="top">
 
-### 01 / NIXON
+### 01 / NixON
 **Windows PC Command Center**
 
 A Windows-first desktop application focused on bringing PC information and system tools into one cohesive interface. Current development is centered on a live system-performance and hardware information experience.
