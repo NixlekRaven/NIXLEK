@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/binary-rain.gif" width="100%" alt="NIXLEK digital portfolio banner">
+<img src="./assets/nixlek-performance-dashboard.svg" width="100%" alt="NIXLEK custom performance dashboard with a neon speedometer gauge">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=8B5CF6&center=true&vCenter=true&width=820&lines=INDEPENDENT+SOFTWARE+DEVELOPER;DIGITAL+PRODUCT+BUILDER;WEB+%26+DESKTOP+APPLICATIONS;DESIGNING.+BUILDING.+REFINING." alt="NIXLEK animated introduction">
 
@@ -48,26 +48,39 @@ I enjoy exploring different areas of development, learning new technologies, and
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### APPLICATION & MOBILE
+### DESKTOP, APPLICATION & MOBILE
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-### SYSTEMS, SCRIPTING & DATA
+### SYSTEMS, NATIVE & LOW-LEVEL ECOSYSTEM
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=111)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white)
+
+### AUTOMATION, SCRIPTING & DATA
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### PLATFORMS & DEVELOPER TOOLS
+### PLATFORMS, BUILD & CONFIGURATION
 
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![XML](https://img.shields.io/badge/XML-0060AC?style=for-the-badge&logo=xml&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+
+<sub>Language badges describe the broader project and systems-development ecosystem. GitHub's language breakdown is repository-specific; frameworks, markup, and configuration formats are shown separately from programming languages.</sub>
 
 </div>
 
@@ -211,6 +224,26 @@ A separate private project associated with PUBG Mobile emulator environments.
 </td>
 </tr>
 </table>
+
+---
+
+<div align="center">
+
+## 「 SYSTEMS & EMULATOR RESEARCH 」
+
+*Relevant language families for legitimate emulator compatibility work, graphics/runtime research, modding, and low-level software analysis.*
+
+| DOMAIN | RELEVANT TECHNOLOGIES |
+|:---|:---|
+| **Native systems** | C, C++, Rust |
+| **Windows tooling** | C#, C++, C, PowerShell |
+| **Android ecosystems** | Java, Kotlin, C/C++ (NDK) |
+| **Automation & test tooling** | Python, JavaScript, Lua |
+| **Low-level fundamentals** | Assembly, debugging symbols, compiler/build toolchains |
+
+These are technologies relevant to understanding runtimes, APIs, device compatibility, performance, and software behavior. They are not a claim that every language is already used in my public repositories or that I have production experience in each one.
+
+</div>
 
 ---
 
