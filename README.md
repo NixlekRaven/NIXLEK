@@ -2,9 +2,6 @@
 
 <img src="./assets/nixlek-performance-dashboard.svg" width="100%" alt="NIXLEK custom performance dashboard with a neon speedometer gauge">
 
-<img src="./assets/jjk-red-banner.jpg" width="100%" alt="Red and black anime-inspired cinematic banner selected by NIXLEK">
-
-<sub>CREATIVE ENERGY · TECHNICAL PRECISION · BUILT BEYOND THE ORDINARY</sub>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=8B5CF6&center=true&vCenter=true&width=820&lines=INDEPENDENT+SOFTWARE+DEVELOPER;DIGITAL+PRODUCT+BUILDER;WEB+%26+DESKTOP+APPLICATIONS;DESIGNING.+BUILDING.+REFINING." alt="NIXLEK animated introduction">
 
